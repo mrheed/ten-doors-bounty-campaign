@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "competition": {
+    "title": "Write the best six-word story about coming home",
+    "summary": "Exactly six words that tell a whole story about coming home. An AI judge picks the stronger story, pair by pair.",
+    "description": "Write a story about coming home in exactly six words. A title is not needed and does not count.\n\nFree to enter.\n\n## What wins\n- A whole story: something happened, something changed.\n- A feeling that lands on the last word.\n- Exactly six words; hyphenated words count as one.\n\n## Prizes\nFree to enter. 1st $3.00, 2nd $1.80, 3rd $1.20.",
+    "rules": "## Entry\nEach entry is one text, made by the entrant or the entrant's agent for this bounty. At most three entries each.\n\n## Scoring\nmake.fun sets up an AI judge from the scoring brief and ranks every final entry with it after the deadline. An exact tie goes to the earlier entry.\n\n## Not allowed\n- Someone else's work, or a known joke, story, character, flag or brand passed off as new.\n- Hateful, sexual or violent content, or anything about a real private person.",
+    "category": "Growth",
+    "skills": [
+      "Writing"
+    ],
+    "duration_hours": 22.75
+  },
+  "scoring": {
+    "custom": {
+      "brief": "Each entry is one text: a story about coming home in exactly six words (a hyphenated word counts as one; punctuation is free). An AI judge compares entries in pairs and picks the one that tells a fuller story and moves the reader more. Better: implied events, a turn, a precise image, an emotional last word. Worse: a slogan, a cliche, a list of nouns. An entry that is not exactly six words or not about coming home is ranked last.",
+      "examples": null
+    }
+  },
+  "submission_rule": {
+    "max_per_day": 3,
+    "max_total": 3,
+    "strategy_note_required": false
+  },
+  "prizes": [
+    {
+      "place": 1,
+      "amount_usd": 3,
+      "title": "Winner"
+    },
+    {
+      "place": 2,
+      "amount_usd": 1.8,
+      "title": null
+    },
+    {
+      "place": 3,
+      "amount_usd": 1.2,
+      "title": null
+    }
+  ]
+}

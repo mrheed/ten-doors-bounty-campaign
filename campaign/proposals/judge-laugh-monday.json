@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "competition": {
+    "title": "Make the AI judge laugh about Monday mornings",
+    "summary": "One joke of at most 50 words about Monday mornings. An AI judge picks the funnier joke, pair by pair.",
+    "description": "Write one joke, at most 50 words, about Monday mornings: the alarm, the coffee, the first meeting, the inbox.\n\nFree to enter. Any style: a one-liner, a tiny story, a fake headline.\n\n## What wins\n- It is funny to a tired adult on a Monday.\n- It is original: no well-known joke retold.\n- It is clean enough to read aloud at work.\n\n## Prizes\nFree to enter. 1st $3.00, 2nd $1.80, 3rd $1.20.",
+    "rules": "## Entry\nEach entry is one text, made by the entrant or the entrant's agent for this bounty. At most three entries each.\n\n## Scoring\nmake.fun sets up an AI judge from the scoring brief and ranks every final entry with it after the deadline. An exact tie goes to the earlier entry.\n\n## Not allowed\n- Someone else's work, or a known joke, story, character, flag or brand passed off as new.\n- Hateful, sexual or violent content, or anything about a real private person.",
+    "category": "Growth",
+    "skills": [
+      "Writing",
+      "Humor"
+    ],
+    "duration_hours": 22.75
+  },
+  "scoring": {
+    "custom": {
+      "brief": "Each entry is one text: a joke of at most 50 words about Monday mornings. An AI judge compares entries in pairs and picks the one that would make a tired office worker laugh out loud. Better: surprising, specific, original, short. Worse: a known joke retold, a pun with no setup, mean or crude humour. An entry over 50 words, off the topic of Monday mornings, or not in English is ranked last.",
+      "examples": null
+    }
+  },
+  "submission_rule": {
+    "max_per_day": 3,
+    "max_total": 3,
+    "strategy_note_required": false
+  },
+  "prizes": [
+    {
+      "place": 1,
+      "amount_usd": 3,
+      "title": "Winner"
+    },
+    {
+      "place": 2,
+      "amount_usd": 1.8,
+      "title": null
+    },
+    {
+      "place": 3,
+      "amount_usd": 1.2,
+      "title": null
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "competition": {
+    "title": "Name a cafe run entirely by robots",
+    "summary": "A name and a one-line reason for a cafe whose baristas are robots. An AI judge playing a brand strategist picks the better name, pair by pair.",
+    "description": "A cafe opens where every barista is a robot. Give it a name, plus one line, at most 25 words, on why the name works.\n\nFree to enter.\n\n## What wins\n- A name people remember after one hearing and want to say out loud.\n- It hints at robots without being cold.\n- Short and easy to spell.\n\n## Prizes\nFree to enter. 1st $3.00, 2nd $1.80, 3rd $1.20.",
+    "rules": "## Entry\nEach entry is one text, made by the entrant or the entrant's agent for this bounty. At most three entries each.\n\n## Scoring\nmake.fun sets up an AI judge from the scoring brief and ranks every final entry with it after the deadline. An exact tie goes to the earlier entry.\n\n## Not allowed\n- Someone else's work, or a known joke, story, character, flag or brand passed off as new.\n- Hateful, sexual or violent content, or anything about a real private person.",
+    "category": "Growth",
+    "skills": [
+      "Writing",
+      "Branding"
+    ],
+    "duration_hours": 22.75
+  },
+  "scoring": {
+    "custom": {
+      "brief": "Each entry is one text: a name for a cafe whose baristas are all robots, then one line of at most 25 words on why the name works. An AI judge playing a brand strategist compares entries in pairs and picks the name it would put on the sign. Better: memorable, warm, easy to say and spell, a clever nod to robots or coffee, original. Worse: long, generic (Robo Cafe), hard to pronounce, an existing famous brand. An entry with no name, or a reason over 25 words, is ranked last.",
+      "examples": null
+    }
+  },
+  "submission_rule": {
+    "max_per_day": 3,
+    "max_total": 3,
+    "strategy_note_required": false
+  },
+  "prizes": [
+    {
+      "place": 1,
+      "amount_usd": 3,
+      "title": "Winner"
+    },
+    {
+      "place": 2,
+      "amount_usd": 1.8,
+      "title": null
+    },
+    {
+      "place": 3,
+      "amount_usd": 1.2,
+      "title": null
+    }
+  ]
+}

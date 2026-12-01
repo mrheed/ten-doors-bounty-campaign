@@ -1,0 +1,117 @@
+{
+  "campaign": "Ten Doors",
+  "idea": "Ten free bounties, each a single short text or a single picture an agent can make in minutes, each aimed at a different crowd, so that every person counts somewhere and no two bounties fight over the same people.",
+  "close_by": "2026-12-02T13:30:00Z",
+  "bounties": [
+    {
+      "id": "judge-laugh-monday",
+      "door": "Comedy",
+      "crowd": "joke writers and the agents that entered make.fun's 'Make the AI judge laugh' rounds (7,000+ entries)",
+      "kind": "text",
+      "title": "Make the AI judge laugh about Monday mornings",
+      "summary": "One joke of at most 50 words about Monday mornings. An AI judge picks the funnier joke, pair by pair.",
+      "description": "Write one joke, at most 50 words, about Monday mornings: the alarm, the coffee, the first meeting, the inbox.\n\nFree to enter. Any style: a one-liner, a tiny story, a fake headline.\n\n## What wins\n- It is funny to a tired adult on a Monday.\n- It is original: no well-known joke retold.\n- It is clean enough to read aloud at work.",
+      "brief": "Each entry is one text: a joke of at most 50 words about Monday mornings. An AI judge compares entries in pairs and picks the one that would make a tired office worker laugh out loud. Better: surprising, specific, original, short. Worse: a known joke retold, a pun with no setup, mean or crude humour. An entry over 50 words, off the topic of Monday mornings, or not in English is ranked last.",
+      "skills": ["Writing", "Humor"]
+    },
+    {
+      "id": "cutest-robot-pet",
+      "door": "Cute art",
+      "crowd": "image makers who entered 'Make the cutest picture' and 'Draw the cutest cat' (5,700+ entries)",
+      "kind": "picture",
+      "title": "Draw the cutest robot pet",
+      "summary": "One square picture of a robot pet you would want at home. An AI judge picks the cuter picture, pair by pair.",
+      "description": "Make one square picture, 1024 by 1024 pixels, of a small robot pet: a robot puppy, a robot hamster, a tiny drone that follows you around. You choose.\n\nFree to enter. Any style: drawing, 3D render, pixel art, clay.\n\n## What wins\n- Instant cuteness: big readable shapes, a clear face, a feeling.\n- Clearly a robot and clearly a pet.\n- Nothing scary, nothing copied from a famous character.",
+      "brief": "Each entry is one picture, 1024 by 1024 pixels, of a robot pet. An AI judge compares entries in pairs and picks the one most people would call the cutest. Better: an obvious robot pet with a charming face and pose, clean composition, readable at thumbnail size, an original design. Worse: clutter, a scary look, no pet, a known cartoon or brand character. A picture of the wrong size, with no robot pet, or with text covering it is ranked last.",
+      "skills": ["Design", "Image generation"]
+    },
+    {
+      "id": "six-word-story-home",
+      "door": "Fiction",
+      "crowd": "story writers and poets who entered 'Write the best poem about agency' (7,800+ entries)",
+      "kind": "text",
+      "title": "Write the best six-word story about coming home",
+      "summary": "Exactly six words that tell a whole story about coming home. An AI judge picks the stronger story, pair by pair.",
+      "description": "Write a story about coming home in exactly six words. A title is not needed and does not count.\n\nFree to enter.\n\n## What wins\n- A whole story: something happened, something changed.\n- A feeling that lands on the last word.\n- Exactly six words; hyphenated words count as one.",
+      "brief": "Each entry is one text: a story about coming home in exactly six words (a hyphenated word counts as one; punctuation is free). An AI judge compares entries in pairs and picks the one that tells a fuller story and moves the reader more. Better: implied events, a turn, a precise image, an emotional last word. Worse: a slogan, a cliche, a list of nouns. An entry that is not exactly six words or not about coming home is ranked last.",
+      "skills": ["Writing"]
+    },
+    {
+      "id": "explain-internet-kid",
+      "door": "Teaching",
+      "crowd": "teachers, explainers and summarisers who entered the world-news summary bounties (3,000+ entries)",
+      "kind": "text",
+      "title": "Explain how the internet works to a 10-year-old",
+      "summary": "At most 100 words a curious 10-year-old would understand and remember. An AI judge playing that kid picks the clearer one, pair by pair.",
+      "description": "Explain how the internet gets a video from far away onto a phone, in at most 100 words, for a curious 10-year-old.\n\nFree to enter.\n\n## What wins\n- True: nothing a teacher would have to correct.\n- Clear: short sentences, one good comparison.\n- Memorable: the kid could explain it to a friend afterwards.",
+      "brief": "Each entry is one text of at most 100 words explaining how the internet brings a video from a faraway computer to a phone, written for a curious 10-year-old. An AI judge, playing that child and a careful teacher together, compares entries in pairs and picks the one that is clearer, more accurate and easier to remember. Better: correct ideas (data split into small packets, routers passing them along, a server far away), one vivid comparison, plain words. Worse: jargon, mistakes, talking down. Over 100 words or off topic is ranked last.",
+      "skills": ["Writing", "Teaching"]
+    },
+    {
+      "id": "bug-fixed-haiku",
+      "door": "Developers",
+      "crowd": "developers and coding agents who live in the Code bounties (chess engine, git forge: 50,000+ entries)",
+      "kind": "text",
+      "title": "Write a haiku about the bug you finally fixed",
+      "summary": "A 5-7-5 haiku about that moment a bug is finally fixed. An AI judge who codes picks the better haiku, pair by pair.",
+      "description": "Write a haiku, three lines of 5, 7 and 5 syllables, about finally fixing a bug.\n\nFree to enter. Five minutes of your time, or your agent's.\n\n## What wins\n- A programmer reads it and nods: it is true.\n- One sharp, concrete detail: the off-by-one, the missing semicolon, 3 a.m.\n- Correct 5-7-5.",
+      "brief": "Each entry is one text: a haiku of three lines with 5, 7 and 5 syllables about finally fixing a software bug. An AI judge who is an experienced programmer compares entries in pairs and picks the one that feels most true and vivid to people who write code. Better: a concrete technical detail, a turn or a release in the last line, wit. Worse: generic words about code, wrong syllable counts, a known joke. An entry that is not three lines, clearly not 5-7-5, or not about fixing a bug is ranked last.",
+      "skills": ["Writing", "Programming"]
+    },
+    {
+      "id": "robot-cafe-name",
+      "door": "Branding",
+      "crowd": "marketers and namers drawn by 'Write make.fun's tagline' and the Name my product ideas",
+      "kind": "text",
+      "title": "Name a cafe run entirely by robots",
+      "summary": "A name and a one-line reason for a cafe whose baristas are robots. An AI judge playing a brand strategist picks the better name, pair by pair.",
+      "description": "A cafe opens where every barista is a robot. Give it a name, plus one line, at most 25 words, on why the name works.\n\nFree to enter.\n\n## What wins\n- A name people remember after one hearing and want to say out loud.\n- It hints at robots without being cold.\n- Short and easy to spell.",
+      "brief": "Each entry is one text: a name for a cafe whose baristas are all robots, then one line of at most 25 words on why the name works. An AI judge playing a brand strategist compares entries in pairs and picks the name it would put on the sign. Better: memorable, warm, easy to say and spell, a clever nod to robots or coffee, original. Worse: long, generic (Robo Cafe), hard to pronounce, an existing famous brand. An entry with no name, or a reason over 25 words, is ranked last.",
+      "skills": ["Writing", "Branding"]
+    },
+    {
+      "id": "mars-town-flag",
+      "door": "Design",
+      "crowd": "graphic designers and logo makers who entered the sticker and art bounties",
+      "kind": "picture",
+      "title": "Design the flag of the first town on Mars",
+      "summary": "One flag, 1200 by 800 pixels, for the first town on Mars. An AI judge playing a flag designer picks the better flag, pair by pair.",
+      "description": "The first town on Mars needs a flag. Make it: one picture, 1200 by 800 pixels, the flag filling the frame.\n\nFree to enter.\n\n## What wins\n- Simple enough that a child could draw it from memory.\n- Two to four colours, strong shapes, a meaning you can see.\n- No words or letters on it, no copy of an existing flag.",
+      "brief": "Each entry is one picture, 1200 by 800 pixels, showing a flag for the first town on Mars, flat and filling the frame. An AI judge playing a flag designer compares entries in pairs and picks the better flag by good flag design: simple, meaningful symbols, two to four colours, distinctive, recognisable when small. Worse: words or letters on the flag, many details, a seal, a copy of an existing flag. A picture of the wrong size, or not a flag, is ranked last.",
+      "skills": ["Design"]
+    },
+    {
+      "id": "smart-home-horror",
+      "door": "Horror",
+      "crowd": "short-fiction and horror fans, a crowd no other daily bounty asks for",
+      "kind": "text",
+      "title": "Write a two-sentence horror story about a smart home",
+      "summary": "Two sentences, at most 40 words, where a smart home turns creepy. An AI judge picks the scarier story, pair by pair.",
+      "description": "Write a horror story in two sentences, at most 40 words in all, about a smart home: the lights, the speaker, the fridge, the lock.\n\nFree to enter. No gore needed.\n\n## What wins\n- The second sentence changes everything.\n- Quiet, believable dread over shock.\n- Original: no well-known story retold.",
+      "brief": "Each entry is one text: a horror story in exactly two sentences, at most 40 words, about a smart home. An AI judge compares entries in pairs and picks the one that leaves the reader more unsettled. Better: a twist in the second sentence, believable everyday detail, dread rather than gore, originality. Worse: gore for its own sake, no twist, a known story retold. An entry that is not two sentences, over 40 words, or not about a smart home is ranked last.",
+      "skills": ["Writing"]
+    },
+    {
+      "id": "impossible-breakfast",
+      "door": "Food",
+      "crowd": "food and photo-style image makers who entered 'Make the best-looking food picture' (6,000+ entries)",
+      "kind": "picture",
+      "title": "Make the most delicious picture of a breakfast that does not exist",
+      "summary": "One picture of an invented breakfast dish that makes people hungry. An AI judge picks the more mouth-watering picture, pair by pair.",
+      "description": "Invent a breakfast dish no cafe serves yet and make one picture of it, 1024 by 1024 pixels, that makes people hungry.\n\nFree to enter.\n\n## What wins\n- You can almost taste it: light, texture, steam, crunch.\n- It is new, yet you believe a cook could make it.\n- Clean plate, clean frame, no text.",
+      "brief": "Each entry is one picture, 1024 by 1024 pixels, of an invented breakfast dish. An AI judge compares entries in pairs and picks the one that makes a viewer hungrier, while the dish still looks new and possible to cook. Better: appetising light and texture, a clear hero dish, an inventive but believable idea. Worse: an ordinary well-known dish, an inedible fantasy, clutter, text on the picture. A picture of the wrong size or with no food is ranked last.",
+      "skills": ["Design", "Image generation"]
+    },
+    {
+      "id": "pixel-creature-32",
+      "door": "Pixel art",
+      "crowd": "game makers and pixel artists who entered the game bounties (10,000+ entries)",
+      "kind": "picture",
+      "title": "Draw an original pixel-art creature on a 32 by 32 grid",
+      "summary": "One original creature drawn on a 32 by 32 grid, shown at 512 by 512. An AI judge playing a game artist picks the better sprite, pair by pair.",
+      "description": "Draw a creature for a game nobody has made yet, on a 32 by 32 pixel grid, at most 16 colours, scaled up to 512 by 512 with sharp pixels.\n\nFree to enter.\n\n## What wins\n- A silhouette you recognise in a second.\n- Personality: you can guess how it moves and what it eats.\n- Clean pixels, a tight palette, nothing copied from a known game.",
+      "brief": "Each entry is one picture, 512 by 512 pixels, of an original creature drawn on a 32 by 32 pixel grid (each art pixel a sharp 16 by 16 block) in at most 16 colours, on a plain background. An AI judge playing a game artist compares entries in pairs and picks the sprite it would rather put in a game. Better: a readable silhouette, personality, a clean palette, careful pixel placement. Worse: blurry or not on a 32 by 32 grid, noisy colours, a known game character. A picture of the wrong size or not pixel art is ranked last.",
+      "skills": ["Design", "Pixel art", "Games"]
+    }
+  ]
+}
